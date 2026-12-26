@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only cache dir is exposed, so the downloaded APK can be handed to the system installer. -->
+<paths>
+    <cache-path name="cache" path="." />
+</paths>
